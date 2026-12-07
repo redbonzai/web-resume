@@ -1,6 +1,6 @@
 {
   "name": "Christian Dominguez",
-  "headline": "Founding Engineer & CTO",
+  "headline": "Founding Engineer & CTO · Technical Delivery & Observability Lead",
   "tagline": "Full-stack, distributed systems and AI-agent platforms. 15+ years shipping APIs, SDKs and production software; three products built from zero as founding engineer.",
   "location": "Aubrey, TX",
   "email": "christian@redbonzai.com",
@@ -21,7 +21,7 @@
   ],
   "photo": "photo.jpg?v=5ac6e3417c",
   "logo": "wj-mark.svg",
-  "summary": "Founding Engineer and CTO with 15+ years designing and shipping distributed systems, APIs, and SDKs. Sole technical owner of WarehouseJobs.com, a production job board, and founding engineer of an AI operations agent (OpenClaw Pilot) and a repair marketplace (Mechanic Dispatch). Deep expertise in TypeScript/NestJS, React and Angular, PostgreSQL, Redis/BullMQ, LLM-agent systems, AI-assisted delivery with GitHub Copilot, Copilot Studio and Azure OpenAI, and contract-first API design, with a record of leading teams and modernizing legacy code across job-board, fintech, healthcare, enterprise, and government domains.",
+  "summary": "Founding Engineer and CTO with 15+ years designing and shipping distributed systems, APIs, and SDKs. Sole technical owner of WarehouseJobs.com, a production job board, and founding engineer of an AI operations agent (OpenClaw Pilot) and a repair marketplace (Mechanic Dispatch). Deep expertise in TypeScript/NestJS, React and Angular, PostgreSQL, Redis/BullMQ, LLM-agent systems, AI-assisted delivery with GitHub Copilot, Copilot Studio and Azure OpenAI, and contract-first API design, with a record of leading teams and modernizing legacy code across job-board, fintech, healthcare, enterprise, and government domains. Leads technical delivery across engineering, infrastructure, and security teams, owning scope, dependencies, risks, and decisions, with hands-on observability (New Relic, OpenTelemetry, CloudWatch, Splunk; APM, distributed tracing, alerting, and escalation design) and vulnerability remediation experience in regulated fintech and pharma environments.",
   "stats": [
     {
       "value": "3",
@@ -131,6 +131,33 @@
       ]
     },
     {
+      "group": "Observability & Monitoring",
+      "items": [
+        "New Relic",
+        "OpenTelemetry",
+        "AWS CloudWatch",
+        "Splunk",
+        "APM",
+        "distributed tracing",
+        "structured logging (pino)",
+        "dashboards & alerting",
+        "health probes & uptime checks",
+        "incident triage & escalation design",
+        "root cause analysis"
+      ]
+    },
+    {
+      "group": "Security & Risk",
+      "items": [
+        "vulnerability assessment & remediation tracking",
+        "secrets-exposure detection",
+        "short-lived credentials / token exchange",
+        "SonarQube",
+        "RBAC & JWT/Passport",
+        "guardrails & audit trails"
+      ]
+    },
+    {
       "group": "Testing & Quality",
       "items": [
         "Jest",
@@ -164,6 +191,16 @@
         "Groups.io",
         "LinkedIn API",
         "GitHub"
+      ]
+    },
+    {
+      "group": "Delivery Leadership",
+      "items": [
+        "technical delivery management",
+        "scope, timeline & dependency tracking",
+        "risk & decision logs",
+        "cross-functional coordination",
+        "team leadership"
       ]
     }
   ],
@@ -279,6 +316,7 @@
       "dates": "09/2025 - 04/2026",
       "location": "Tampa, FL",
       "tags": [
+        "New Relic",
         "Go",
         "NestJS",
         "AWS",
@@ -296,6 +334,7 @@
         "Created reusable AWS CDK L2/L3 constructs (TypeScript and Go) and React/Angular dashboards for deployment state and system health.",
         "Implemented Blue/Green and Canary deployments, telemetry-driven release gates, and automated rollback; integrated CloudWatch and OpenTelemetry.",
         "Designed Redis-based caching and state coordination for low-latency distributed workflows.",
+        "Monitored provisioning services in New Relic and CloudWatch, with OpenTelemetry traces feeding release gates, and drove remediation of dependency and container vulnerability findings through CI before deployment.",
         "Used GitHub Copilot in local development and the delivery pipeline (pull-request review, test and infrastructure scaffolding) under team rules: no secrets or sensitive data in prompts, and human review and passing CI before any production deploy."
       ]
     },
@@ -305,6 +344,7 @@
       "dates": "12/2024 - 09/2025",
       "location": "Chantilly, VA",
       "tags": [
+        "New Relic",
         "Java",
         "Spring Boot",
         "Scala",
@@ -323,6 +363,7 @@
         "Implemented Blue/Green and Canary releases in One Pipeline/Jenkins; Kubernetes probes, autoscaling, and fault tolerance.",
         "Integrated OpenTelemetry, CloudWatch, distributed tracing, and structured logging; participated in incident response and root cause analysis.",
         "Automated infrastructure with AWS CDK (Golang); built Redis caching, TTL/invalidation strategies, and rate limiting for high-throughput APIs.",
+        "Used New Relic APM alongside OpenTelemetry and CloudWatch for service dashboards, alerting, and transaction tracing; coordinated vulnerability-scan remediation with security teams, tracking findings to closure before release.",
         "Used GitHub Copilot for local development and production delivery under enterprise governance: suggestions matching public code blocked, no secrets or customer data in prompts, and every Copilot-assisted change reviewed and tested before release."
       ]
     },
@@ -332,6 +373,7 @@
       "dates": "07/2024 - 02/2025",
       "location": "New York, NY",
       "tags": [
+        "New Relic",
         "NestJS",
         "Go",
         "AWS",
@@ -347,6 +389,7 @@
         "Built a GitHub Token Exchange service issuing fine-grained, short-lived credentials for CI/CD pipelines, and JIT token generation for SonarQube scans.",
         "Developed a NestJS Security Monitoring platform integrating GitHub, Jira, and Slack to detect and respond to secrets exposure in real time.",
         "Delivered a React/Docusaurus documentation platform that improved developer onboarding for CI/CD security tooling.",
+        "Tracked vulnerability and secrets-exposure findings to remediation across engineering teams, with owners, due dates, and escalation through Jira and Slack, and monitored the security platform in New Relic.",
         "Helped roll out GitHub Copilot to the engineering team: usage guidelines, security and IP settings, and prompt patterns for tests and documentation, with Copilot output going through normal code review and CI/CD before production."
       ]
     },
